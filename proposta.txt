@@ -1,0 +1,1 @@
+Vai ser desenvolvido um protótipo de e-commerce vinculando propositalmente dados de Clientes e Produtos a Compras, assim sendo possível relacionar dados e encontrar, eventualmente, pessoas que compraram o produto xpto. Após isso, um esquema usando estatística será desenvolvido para "espalhar" essas informações, dificultando a técnica de pesquisa de dados.
